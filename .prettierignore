@@ -1,0 +1,7 @@
+# ignore node_modules dist public
+node_modules
+dist
+public
+
+# ignore all HTML files
+*.html

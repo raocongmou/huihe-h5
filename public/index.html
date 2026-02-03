@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head ontouchstart="">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0,user-scalable=0, viewport-fit=cover">
+    <!-- https://vant-ui.github.io/vant/v3/#/zh-CN/advanced-usage -->
+    <!-- 开启顶部安全区适配 -->
+    <van-nav-bar safe-area-inset-top />
+    <!-- 开启底部安全区适配 -->
+    <van-number-keyboard safe-area-inset-bottom />
+    <title><%= webpackConfig.name %></title>
+    <link rel="stylesheet" type="text/css" href="https://res.wx.qq.com/open/libs/weui/1.1.2/weui-for-work.min.css">
+    <script src="//res.wx.qq.com/open/js/jweixin-1.2.0.js"></script>
+    <script src="https://open.work.weixin.qq.com/wwopen/js/jwxwork-1.0.0.js"></script>
+    <style>
+        html, body {
+            margin: 0;
+            border: 0;
+        }
+    </style>
+</head>
+<!-- <body ontouchstart=""> -->
+<body>
+<div id="app"></div>
+</body>
+</html>
